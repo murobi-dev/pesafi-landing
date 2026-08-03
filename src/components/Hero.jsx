@@ -48,13 +48,13 @@ export default function Hero() {
         />
 
         <Reveal delay={60}>
-          <p className="mx-auto mt-8 max-w-[560px] text-[12.75px]/[18px] font-medium text-text-soft sm:text-body">
+          <p className="mx-auto mt-4 max-w-[600px] text-[12.75px]/[18px] font-medium text-text-soft sm:text-[18px]/[24px]">
             Track your money with AI that reads your mobile money texts, sorts your spending,
             and keeps your Vikoba in check. No manual entry. Just clarity.
           </p>
         </Reveal>
 
-        <Reveal delay={110} className="mt-9">
+        <Reveal delay={110} className="mt-14">
           <WaitlistForm id="hero-waitlist" />
         </Reveal>
 
@@ -65,7 +65,7 @@ export default function Hero() {
           <div className="animate-float relative mx-auto aspect-[1024/1049] w-[300px] overflow-hidden sm:w-[380px] lg:w-[420px]">
             <img
               src="/images/device-home.png"
-              alt="Pesaf home screen on a phone: total expense, quick actions, and Vikoba groups"
+              alt="Pesafy home screen on a phone: total expense, quick actions, and Vikoba groups"
               width={512}
               height={1049}
               className="w-full h-auto"

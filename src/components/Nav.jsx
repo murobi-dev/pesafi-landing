@@ -21,7 +21,7 @@ export default function Nav() {
     >
       <nav className="mx-auto flex h-[86px] max-w-[1440px] items-center justify-between px-6 sm:px-10 lg:px-[50px]">
         <a href="#top" className="text-[22px] font-bold tracking-tight text-text" onClick={(e) => { e.preventDefault(); scrollToId('top') }}>
-          Pesaf
+          Pesafy
         </a>
         <button
           onClick={() => scrollToId('hero-waitlist')}
