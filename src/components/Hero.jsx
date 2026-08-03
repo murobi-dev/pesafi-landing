@@ -9,7 +9,7 @@ const headline = [
 
 export default function Hero() {
   return (
-    <section id="top" className="relative isolate overflow-hidden pt-[150px] pb-20 sm:pt-[170px]">
+    <section id="top" className="relative isolate overflow-hidden pt-[150px] sm:pt-[170px]">
       {/* Concentric rings — the file's decorative circles. Hidden on mobile,
           where they crowd a screen already busy with the device mockup. */}
       <div
@@ -55,14 +55,19 @@ export default function Hero() {
           <WaitlistForm id="hero-waitlist" />
         </Reveal>
 
+        {/* Cropped at roughly half height, same as the Figma frame — the
+            phone bleeds off the bottom edge rather than shrinking to fit
+            whole, so the screen's layout reads at real size. */}
         <Reveal delay={160} className="relative mt-16 w-full">
-          <img
-            src="/images/device-home.png"
-            alt="PesaFi home screen on a phone: total expense, quick actions, and Vikoba groups"
-            width={512}
-            height={1049}
-            className="animate-float relative z-10 mx-auto h-auto w-[260px] max-w-full drop-shadow-[0_40px_80px_rgba(20,20,20,0.14)] sm:w-[320px] lg:w-[360px]"
-          />
+          <div className="relative mx-auto aspect-[1024/1049] w-[300px] overflow-hidden sm:w-[380px] lg:w-[420px]">
+            <img
+              src="/images/device-home.png"
+              alt="PesaFi home screen on a phone: total expense, quick actions, and Vikoba groups"
+              width={512}
+              height={1049}
+              className="animate-float absolute inset-x-0 top-0 z-10 h-auto w-full drop-shadow-[0_40px_80px_rgba(20,20,20,0.14)]"
+            />
+          </div>
         </Reveal>
       </div>
     </section>
