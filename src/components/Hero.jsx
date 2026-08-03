@@ -31,13 +31,13 @@ export default function Hero() {
           <button
             type="button"
             data-no-press
-            className="mb-4 inline-flex cursor-default items-center gap-[7px] rounded-full bg-accent-chip px-[10.5px] py-[7px] sm:gap-[7.5px] sm:px-[11.25px] sm:py-[7.5px]"
+            className="mb-4 inline-flex cursor-default items-center gap-[7px] rounded-full bg-accent-chip px-[10.5px] py-[7px] sm:gap-[9px] sm:px-[13.5px] sm:py-[9px]"
           >
-            <span className="relative flex size-[7px] sm:size-[7.5px]" aria-hidden="true">
+            <span className="relative flex size-[7px] sm:size-[9px]" aria-hidden="true">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75" />
-              <span className="relative inline-flex size-[7px] rounded-full bg-accent sm:size-[7.5px]" />
+              <span className="relative inline-flex size-[7px] rounded-full bg-accent sm:size-[9px]" />
             </span>
-            <span className="text-[10.5px]/[14px] font-medium text-accent sm:text-[11.25px]/[15px]">Pesa inayoeleweka</span>
+            <span className="text-[10.5px]/[14px] font-medium text-accent sm:text-[13.5px]/[18px]">Pesa inayoeleweka</span>
           </button>
         </Reveal>
 
@@ -48,7 +48,7 @@ export default function Hero() {
         />
 
         <Reveal delay={60}>
-          <p className="mx-auto mt-8 max-w-[560px] text-[12.75px]/[18px] font-medium text-text-soft sm:text-[17.1px]/[22.5px]">
+          <p className="mx-auto mt-8 max-w-[560px] text-[12.75px]/[18px] font-medium text-text-soft sm:text-body">
             Track your money with AI that reads your mobile money texts, sorts your spending,
             and keeps your Vikoba in check. No manual entry. Just clarity.
           </p>
@@ -65,7 +65,7 @@ export default function Hero() {
           <div className="animate-float relative mx-auto aspect-[1024/1049] w-[300px] overflow-hidden sm:w-[380px] lg:w-[420px]">
             <img
               src="/images/device-home.png"
-              alt="PesaFi home screen on a phone: total expense, quick actions, and Vikoba groups"
+              alt="Pesaf home screen on a phone: total expense, quick actions, and Vikoba groups"
               width={512}
               height={1049}
               className="w-full h-auto"

@@ -1,6 +1,6 @@
-# PesaFi — landing page
+# Pesaf — landing page
 
-Marketing site for PesaFi. A standalone Vite + React 19 + Tailwind v4 project —
+Marketing site for Pesaf. A standalone Vite + React 19 + Tailwind v4 project —
 separate from the `pesafi/` app repo on purpose, so it deploys to Vercel on
 its own domain/project without dragging the app's serverless functions along.
 
