@@ -10,11 +10,14 @@ const headline = [
 export default function Hero() {
   return (
     <section id="top" className="relative isolate overflow-hidden pt-[150px] sm:pt-[170px]">
-      {/* Concentric rings — the file's decorative circles. Hidden on mobile,
-          where they crowd a screen already busy with the device mockup. */}
+      {/* Concentric rings — the file's decorative circles, anchored bottom-right
+          exactly like the Figma frame (cluster at left 911/top 447 in a
+          1440x1024 frame -> right -356px/bottom -308px off a 885px circle).
+          Hidden on mobile, where they crowd a screen already busy with the
+          device mockup. */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute right-[-18%] top-[28%] -z-20 hidden aspect-square w-[900px] max-w-none sm:block"
+        className="pointer-events-none absolute right-[-356px] bottom-[-308px] -z-20 hidden aspect-square w-[885px] max-w-none sm:block"
       >
         <div className="absolute inset-0 rounded-full" style={{ background: 'var(--vikoba-ring-1)' }} />
         <div className="absolute inset-[16%] rounded-full" style={{ background: 'var(--vikoba-ring-2)' }} />
@@ -45,9 +48,9 @@ export default function Hero() {
         />
 
         <Reveal delay={60}>
-          <p className="mx-auto mt-8 max-w-[560px] text-body font-medium text-text-soft">
-            Track your money with AI that reads your M-Pesa texts, sorts your spending, and
-            keeps your Vikoba in check. No manual entry. Just clarity.
+          <p className="mx-auto mt-8 max-w-[560px] text-[12px]/[17px] font-medium text-text-soft sm:text-body">
+            Track your money with AI that reads your mobile money texts, sorts your spending,
+            and keeps your Vikoba in check. No manual entry. Just clarity.
           </p>
         </Reveal>
 
