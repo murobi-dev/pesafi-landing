@@ -4,19 +4,13 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const BETA_APP_URL = 'https://app.pesafy.xyz'
 const BETA_REDIRECT_MS = 1400
 const WAITLIST_RESET_MS = 3200
-const BETA_CAP = 50
 
 /**
- * Beta is the primary ask, waitlist is the net underneath it — a capped
- * cohort proves the product survives a stranger's thumb; a waitlist only
- * proves someone was curious. Both submit the same field, distinguished by
- * which button triggered the native SubmitEvent (`submitter`), so there's
- * one input to fill in rather than two competing forms.
- *
- * The "50" above is a stated cap, not a live counter — an actual
- * decrementing "N spots left" needs a backend to track real signups, which
- * doesn't exist yet. A number that never moves as people join is worse than
- * no number, so this doesn't pretend to be one.
+ * Beta is the primary ask, waitlist is the net underneath it — a cohort
+ * proves the product survives a stranger's thumb; a waitlist only proves
+ * someone was curious. Both submit the same field, distinguished by which
+ * button triggered the native SubmitEvent (`submitter`), so there's one
+ * input to fill in rather than two competing forms.
  */
 export default function WaitlistForm({ id }) {
   const [email, setEmail] = useState('')
@@ -126,15 +120,13 @@ export default function WaitlistForm({ id }) {
         </button>
       </form>
 
-      <p className="text-sub text-text-faint">Limited to the first {BETA_CAP} beta testers.</p>
-
       <button
         type="submit"
         form={formId}
         name="intent"
         value="waitlist"
         disabled={busy}
-        className="text-meta font-medium text-text-muted underline-offset-4 transition-colors duration-150 hover:text-text hover:underline disabled:opacity-60"
+        className="text-sub font-medium text-text-muted underline-offset-4 transition-colors duration-150 hover:text-text hover:underline disabled:opacity-60"
       >
         {busy && intent === 'waitlist' ? 'Joining…' : 'Not now — join the waitlist instead'}
       </button>
