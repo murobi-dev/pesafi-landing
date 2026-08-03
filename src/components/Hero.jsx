@@ -59,13 +59,13 @@ export default function Hero() {
             phone bleeds off the bottom edge rather than shrinking to fit
             whole, so the screen's layout reads at real size. */}
         <Reveal delay={160} className="relative mt-16 w-full">
-          <div className="relative mx-auto aspect-[1024/1049] w-[300px] overflow-hidden sm:w-[380px] lg:w-[420px]">
+          <div className="animate-float relative mx-auto aspect-[1024/1049] w-[300px] overflow-hidden sm:w-[380px] lg:w-[420px]">
             <img
               src="/images/device-home.png"
               alt="PesaFi home screen on a phone: total expense, quick actions, and Vikoba groups"
               width={512}
               height={1049}
-              className="animate-float absolute inset-x-0 top-0 z-10 h-auto w-full drop-shadow-[0_40px_80px_rgba(20,20,20,0.14)]"
+              className="w-full h-auto drop-shadow-[0_40px_80px_rgba(20,20,20,0.14)]"
             />
           </div>
         </Reveal>
