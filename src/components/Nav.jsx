@@ -1,10 +1,8 @@
 import { useEffect, useState } from 'react'
 import { scrollToId } from '../lib/useLenis'
-import { useMagnetic } from '../lib/useMagnetic'
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false)
-  const magneticRef = useMagnetic(0.3)
 
   useEffect(() => {
     function onScroll() {
@@ -26,9 +24,8 @@ export default function Nav() {
           PesaFi
         </a>
         <button
-          ref={magneticRef}
           onClick={() => scrollToId('hero-waitlist')}
-          className="magnetic btn-primary flex h-[43px] items-center justify-center rounded-full px-[22px] text-btn font-medium"
+          className="btn-primary flex h-[43px] items-center justify-center rounded-full px-[22px] text-btn font-medium transition-transform duration-150"
         >
           Join Waitlist
         </button>

@@ -1,6 +1,5 @@
 import SplitText from './SplitText'
 import WaitlistForm from './WaitlistForm'
-import CursorGlow from './CursorGlow'
 import Reveal from './Reveal'
 
 const headline = [
@@ -11,19 +10,15 @@ const headline = [
 export default function Hero() {
   return (
     <section id="top" className="relative isolate overflow-hidden pt-[150px] pb-20 sm:pt-[170px]">
-      <CursorGlow />
-
-      {/* Concentric rings — the file's decorative circles, tucked bottom-right */}
+      {/* Concentric rings — the file's decorative circles. Hidden on mobile,
+          where they crowd a screen already busy with the device mockup. */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-[28vw] top-[22vw] -z-20 aspect-square w-[92vw] max-w-[900px] sm:-right-[20vw] sm:top-[18vw] lg:right-[-18%] lg:top-[28%]"
+        className="pointer-events-none absolute right-[-18%] top-[28%] -z-20 hidden aspect-square w-[900px] max-w-none sm:block"
       >
         <div className="absolute inset-0 rounded-full" style={{ background: 'var(--vikoba-ring-1)' }} />
         <div className="absolute inset-[16%] rounded-full" style={{ background: 'var(--vikoba-ring-2)' }} />
-        <div
-          className="absolute inset-[28%] rounded-full"
-          style={{ background: 'var(--vikoba-ring-3)', animation: 'drift 60s linear infinite' }}
-        />
+        <div className="absolute inset-[28%] rounded-full" style={{ background: 'var(--vikoba-ring-3)' }} />
       </div>
 
       <div className="mx-auto flex max-w-[1100px] flex-col items-center px-6 text-center sm:px-10">
@@ -49,18 +44,18 @@ export default function Hero() {
           className="max-w-[1080px] text-[clamp(2.5rem,3.2vw+1.75rem,5rem)] font-semibold leading-[1.05] tracking-[-0.01em]"
         />
 
-        <Reveal delay={80}>
+        <Reveal delay={60}>
           <p className="mx-auto mt-8 max-w-[560px] text-body font-medium text-text-soft">
             Track your money with AI that reads your M-Pesa texts, sorts your spending, and
             keeps your Vikoba in check. No manual entry. Just clarity.
           </p>
         </Reveal>
 
-        <Reveal delay={140} className="mt-9">
+        <Reveal delay={110} className="mt-9">
           <WaitlistForm id="hero-waitlist" />
         </Reveal>
 
-        <Reveal delay={200} className="relative mt-16 w-full">
+        <Reveal delay={160} className="relative mt-16 w-full">
           <img
             src="/images/device-home.png"
             alt="PesaFi home screen on a phone: total expense, quick actions, and Vikoba groups"

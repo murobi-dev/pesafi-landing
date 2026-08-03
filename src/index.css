@@ -168,27 +168,16 @@
   }
 }
 
-@utility fade-x {
-  mask-image: linear-gradient(
-    to right,
-    transparent 0,
-    #000 var(--fade-left, 32px),
-    #000 calc(100% - var(--fade-right, 32px)),
-    transparent 100%
-  );
-}
-
 /* ── Reveal-on-scroll ───────────────────────────────────────────────────
    Toggled by the useReveal IntersectionObserver hook, which stamps
-   data-inview="true" once an element crosses the viewport threshold. Every
-   section uses the same rise + fade so nothing on the page moves in a way
-   the rest of it doesn't. */
+   data-inview="true" once an element crosses the viewport threshold. Kept
+   short and small — a quiet settle-in, not an entrance. */
 [data-reveal] {
   opacity: 0;
-  transform: translateY(28px);
+  transform: translateY(12px);
   transition:
-    opacity 720ms var(--ease-out),
-    transform 720ms var(--ease-out);
+    opacity 460ms var(--ease-out),
+    transform 460ms var(--ease-out);
   transition-delay: var(--reveal-delay, 0ms);
 }
 [data-reveal='true'] {
@@ -198,30 +187,22 @@
 
 /* ── Split-text letter reveal ───────────────────────────────────────────
    Each character is an inline-block span; JS sets --i so the delay reads
-   left to right without every caller hand-rolling nth-child math. */
+   left to right without every caller hand-rolling nth-child math. A plain
+   fade + rise, no rotate and no hover flourish — the headline should read
+   as settling into place, not performing. */
 .split-char {
   display: inline-block;
   opacity: 0;
-  transform: translateY(0.55em) rotate(6deg);
+  transform: translateY(0.35em);
   transition:
-    opacity 620ms var(--ease-out),
-    transform 780ms var(--ease-spring);
-  transition-delay: calc(var(--i, 0) * 18ms + var(--split-delay, 0ms));
+    opacity 420ms var(--ease-out),
+    transform 420ms var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 10ms + var(--split-delay, 0ms));
   will-change: transform, opacity;
 }
 .split-char.is-in {
   opacity: 1;
   transform: none;
-}
-/* A quiet idle wave on hover — the "meaningful" part of the letter effect:
-   nearby characters lift a beat apart, like a key being pressed down a row. */
-.split-line:hover .split-char.is-in {
-  animation: letter-wave 900ms var(--ease-out) calc(var(--i, 0) * 22ms);
-}
-@keyframes letter-wave {
-  30% {
-    transform: translateY(-6px);
-  }
 }
 
 @keyframes float-y {
@@ -230,42 +211,11 @@
     transform: translateY(0);
   }
   50% {
-    transform: translateY(-14px);
+    transform: translateY(-8px);
   }
 }
 .animate-float {
-  animation: float-y 6.5s var(--ease-out) infinite;
-}
-
-@keyframes drift {
-  0% {
-    transform: rotate(0deg);
-  }
-  100% {
-    transform: rotate(360deg);
-  }
-}
-
-@keyframes marquee {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
-}
-.animate-marquee {
-  animation: marquee 26s linear infinite;
-}
-
-/* Magnetic buttons read their pull from inline custom properties set by
-   useMagnetic on pointermove; resting state is the identity transform. */
-.magnetic {
-  transform: translate(var(--mx, 0px), var(--my, 0px));
-  transition: transform 500ms var(--ease-spring);
-}
-.magnetic:active {
-  transition-duration: 150ms;
+  animation: float-y 7s var(--ease-out) infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {

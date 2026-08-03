@@ -1,12 +1,10 @@
 import { useState } from 'react'
-import { useMagnetic } from '../lib/useMagnetic'
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
 export default function WaitlistForm({ id, size = 'default' }) {
   const [email, setEmail] = useState('')
   const [status, setStatus] = useState('idle') // idle | invalid | loading | done
-  const magneticRef = useMagnetic(0.25)
 
   function onSubmit(e) {
     e.preventDefault()
@@ -60,9 +58,8 @@ export default function WaitlistForm({ id, size = 'default' }) {
         className="min-w-0 flex-1 bg-transparent text-body text-text placeholder:text-text-muted outline-none"
       />
       <button
-        ref={magneticRef}
         type="submit"
-        className="magnetic btn-primary flex h-full shrink-0 items-center justify-center rounded-full px-5 text-btn font-medium transition-transform duration-150"
+        className="btn-primary flex h-full shrink-0 items-center justify-center rounded-full px-5 text-btn font-medium transition-transform duration-150"
       >
         {status === 'loading' ? 'Joining…' : 'Join Waitlist'}
       </button>
