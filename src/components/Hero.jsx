@@ -65,7 +65,7 @@ export default function Hero() {
               alt="PesaFi home screen on a phone: total expense, quick actions, and Vikoba groups"
               width={512}
               height={1049}
-              className="w-full h-auto drop-shadow-[0_40px_80px_rgba(20,20,20,0.14)]"
+              className="w-full h-auto"
             />
           </div>
         </Reveal>
