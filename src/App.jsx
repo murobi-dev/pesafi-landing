@@ -1,6 +1,7 @@
 import { useLenis } from './lib/useLenis'
 import Nav from './components/Nav'
 import Hero from './components/Hero'
+import Footer from './components/Footer'
 
 export default function App() {
   useLenis()
@@ -11,6 +12,7 @@ export default function App() {
       <main>
         <Hero />
       </main>
+      <Footer />
     </div>
   )
 }

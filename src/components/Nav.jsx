@@ -27,7 +27,7 @@ export default function Nav() {
           onClick={() => scrollToId('hero-waitlist')}
           className="btn-primary flex h-[43px] items-center justify-center rounded-full px-[22px] text-btn font-medium transition-transform duration-150"
         >
-          Join Waitlist
+          Join Beta
         </button>
       </nav>
     </header>
