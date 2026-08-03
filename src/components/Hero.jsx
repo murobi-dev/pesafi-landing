@@ -41,7 +41,7 @@ export default function Hero() {
         <SplitText
           as="h1"
           segments={headline}
-          className="max-w-[1080px] text-[clamp(2.5rem,3.2vw+1.75rem,5rem)] font-semibold leading-[1.05] tracking-[-0.01em]"
+          className="max-w-[1120px] text-[clamp(2.75rem,3.5vw+1.85rem,5.5rem)] font-semibold leading-[1.05] tracking-[-0.01em]"
         />
 
         <Reveal delay={60}>
