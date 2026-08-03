@@ -63,7 +63,11 @@ export async function connect() {
       await sleep(settle)
     },
     async screenshot(file, clip) {
-      const shot = await send('Page.captureScreenshot', { format: 'png', clip, captureBeyondViewport: !!clip })
+      const shot = await send('Page.captureScreenshot', {
+        format: 'png',
+        clip: clip ? { ...clip, scale: 1 } : undefined,
+        captureBeyondViewport: !!clip,
+      })
       const { writeFileSync } = await import('node:fs')
       writeFileSync(file, Buffer.from(shot.data, 'base64'))
       return file

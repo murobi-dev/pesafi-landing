@@ -1,6 +1,7 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const CONFIRMATION_MS = 3200
 
 export default function WaitlistForm({ id, size = 'default' }) {
   const [email, setEmail] = useState('')
@@ -16,13 +17,25 @@ export default function WaitlistForm({ id, size = 'default' }) {
     window.setTimeout(() => setStatus('done'), 620)
   }
 
+  // The confirmation is a receipt, not a new resting state — hand the field
+  // back so a second signup (a different email, a typo fixed) doesn't need
+  // a page refresh to get there.
+  useEffect(() => {
+    if (status !== 'done') return
+    const timer = window.setTimeout(() => {
+      setStatus('idle')
+      setEmail('')
+    }, CONFIRMATION_MS)
+    return () => window.clearTimeout(timer)
+  }, [status])
+
   const isLarge = size === 'large'
 
   if (status === 'done') {
     return (
       <div
         id={id}
-        className={`flex items-center gap-2.5 rounded-full bg-surface pl-6 pr-2 ${
+        className={`flex items-center justify-center gap-2.5 rounded-full bg-surface px-6 ${
           isLarge ? 'h-14' : 'h-[46px]'
         } w-full max-w-[390px] card-edge`}
         role="status"

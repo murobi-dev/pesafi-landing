@@ -48,7 +48,7 @@ export default function Hero() {
         />
 
         <Reveal delay={60}>
-          <p className="mx-auto mt-4 max-w-[600px] text-[12.75px]/[18px] font-medium text-text-soft sm:mt-6 sm:text-[15px]/[20px]">
+          <p className="mx-auto mt-5 max-w-[600px] text-[12.75px]/[18px] font-medium text-text-soft sm:mt-6 sm:text-[15px]/[20px]">
             Track your money with AI that reads your mobile money texts, sorts your spending,
             <br className="hidden sm:block" /> and keeps your Vikoba in check. No manual entry. Just clarity.
           </p>
