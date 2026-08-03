@@ -126,7 +126,7 @@ export default function WaitlistForm({ id }) {
         name="intent"
         value="waitlist"
         disabled={busy}
-        className="text-sub font-medium text-text-muted underline-offset-4 transition-colors duration-150 hover:text-text hover:underline disabled:opacity-60"
+        className="text-[12.75px]/[18px] font-medium text-text-muted underline-offset-4 transition-colors duration-150 hover:text-text hover:underline disabled:opacity-60 sm:text-[15px]/[20px]"
       >
         {busy && intent === 'waitlist' ? 'Joining…' : 'Not now — join the waitlist instead'}
       </button>
