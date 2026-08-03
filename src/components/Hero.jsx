@@ -31,13 +31,13 @@ export default function Hero() {
           <button
             type="button"
             data-no-press
-            className="mb-4 inline-flex cursor-default items-center gap-[7px] rounded-full bg-accent-chip px-[10.5px] py-[7px]"
+            className="mb-4 inline-flex cursor-default items-center gap-[7px] rounded-full bg-accent-chip px-[10.5px] py-[7px] sm:gap-[7.5px] sm:px-[11.25px] sm:py-[7.5px]"
           >
-            <span className="relative flex size-[7px]" aria-hidden="true">
+            <span className="relative flex size-[7px] sm:size-[7.5px]" aria-hidden="true">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75" />
-              <span className="relative inline-flex size-[7px] rounded-full bg-accent" />
+              <span className="relative inline-flex size-[7px] rounded-full bg-accent sm:size-[7.5px]" />
             </span>
-            <span className="text-[10.5px]/[14px] font-medium text-accent">Pesa inayoeleweka</span>
+            <span className="text-[10.5px]/[14px] font-medium text-accent sm:text-[11.25px]/[15px]">Pesa inayoeleweka</span>
           </button>
         </Reveal>
 
@@ -48,7 +48,7 @@ export default function Hero() {
         />
 
         <Reveal delay={60}>
-          <p className="mx-auto mt-8 max-w-[560px] text-[12.75px]/[18px] font-medium text-text-soft sm:text-body">
+          <p className="mx-auto mt-8 max-w-[560px] text-[12.75px]/[18px] font-medium text-text-soft sm:text-[17.1px]/[22.5px]">
             Track your money with AI that reads your mobile money texts, sorts your spending,
             and keeps your Vikoba in check. No manual entry. Just clarity.
           </p>
